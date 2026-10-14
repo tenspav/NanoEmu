@@ -20,3 +20,4 @@ __pycache__/
 emulator/*.log
 emulator/retailos-patched.bin
 workers/
+games/
