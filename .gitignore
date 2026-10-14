@@ -21,3 +21,4 @@ emulator/*.log
 emulator/retailos-patched.bin
 workers/
 games/
+emulator/state/
