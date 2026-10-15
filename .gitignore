@@ -5,6 +5,7 @@ files-from-mac/
 # build artifacts
 emulator/vendor/
 emulator/build/
+emulator/dist/
 emulator/sysroot/
 probe/dumpram/build/
 probe/install/AllApps-B.pack.new
