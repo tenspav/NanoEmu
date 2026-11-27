@@ -58,7 +58,7 @@ clean:
 # the launcher app's process) and then linked ALONE with -nostdlib + libgcc
 # and --no-undefined: any OS / SDK / libc reference fails the build.
 NM       := arm-none-eabi-nm
-NANOAPPS ?= $(firstword $(wildcard ../../../nanobtfix-untether/nanoapps /home/pavliukov/ipodwork/NanoApps))
+NANOAPPS ?= $(firstword $(wildcard ../../../nanobtfix-untether/nanoapps ../../../NanoApps))
 SD_CFLAGS := -mcpu=cortex-a8 -mthumb -mfpu=neon \
              -fno-pic -fno-builtin -ffreestanding -nostdlib \
              -fno-jump-tables -fno-common -fno-exceptions \
@@ -98,7 +98,7 @@ $(BUILD)/handoff-check.elf: $(BUILD)/handoff.o
 	@$(SIZE) $@
 
 # --- piece 4: chainloader app glue (chainloader.elf / .bin / .hbapp) -------
-MKRELOCAPP := $(firstword $(wildcard $(NANOAPPS)/tools/mkrelocapp.py /home/pavliukov/ipodwork/NanoApps/tools/mkrelocapp.py))
+MKRELOCAPP := $(firstword $(wildcard $(NANOAPPS)/tools/mkrelocapp.py ../../../NanoApps/tools/mkrelocapp.py))
 
 .PHONY: chainloader
 all: chainloader

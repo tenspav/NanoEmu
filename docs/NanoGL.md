@@ -15,21 +15,21 @@ NanoGL is NanoEmu's reimplementation of the iPod nano 7G's GPU pipeline (PowerVR
 | Alpha test | ✅ | gltest variants 22-24 |
 | Back-face culling | ✅ | gltest v12/v20 |
 | Bilinear filtering (single filter bit) | ✅ | gltest v27 smooth edges |
-| Mipmaps (uploaded levels) | ✅ | S37 |
-| Near-plane clipping | ✅ | S38: floor crossing camera plane |
-| glColorMask | ✅ | S41 |
-| Fixed-function lighting | ✅ | S43 |
-| GL_BYTE / GL_SHORT normals | ✅ | S44 |
-| GL_POINTS / point sprites | ✅ | S46 |
-| Fog (LINEAR / EXP / EXP2) | ✅ exact factors | S42 |
-| PVRTC 4bpp / 2bpp (RGB + RGBA) | ✅ bit-exact vs an independent decoder | S63: gltest 78-81 |
-| Paletted 4bpp / 8bpp (all 5 palette formats) | ✅ exact (the driver expands them on the CPU) | S63: gltest 82-87 |
+| Mipmaps (uploaded levels) | ✅ | gltest v30 to v33 |
+| Near-plane clipping | ✅ | Floor crossing camera plane |
+| glColorMask | ✅ | gltest v37 to v40 |
+| Fixed-function lighting | ✅ | gltest v45 to v51 |
+| GL_BYTE / GL_SHORT normals | ✅ | gltest variants |
+| GL_POINTS / point sprites | ✅ | gltest variants |
+| Fog (LINEAR / EXP / EXP2) | ✅ exact factors | gltest v41 to v44 |
+| PVRTC 4bpp / 2bpp (RGB + RGBA) | ✅ bit-exact vs an independent decoder | gltest 78-81 |
+| Paletted 4bpp / 8bpp (all 5 palette formats) | ✅ exact (the driver expands them on the CPU) | gltest 82-87 |
 
 ## Verified as "driver never sends it" (nothing to model)
 
-- Two-sided lighting (S45)
-- Polygon offset (S47)
-- Stencil (the OS GL driver has no stencil path, S39)
+- Two-sided lighting
+- Polygon offset
+- Stencil (the OS GL driver has no stencil path)
 
 ## Known gaps / in progress
 

@@ -1,5 +1,6 @@
 from PIL import Image, ImageDraw, ImageFilter
-import math
+import math, os
+HERE=os.path.dirname(os.path.abspath(__file__))
 S=2048; BG=(10,18,32); T=(20,184,166); C=(103,232,249)
 def layer(): return Image.new("RGBA",(S,S),(0,0,0,0))
 base=Image.new("RGBA",(S,S),BG+(255,))
@@ -46,5 +47,5 @@ both(wheel)
 glow=glow.filter(ImageFilter.GaussianBlur(28))
 base.alpha_composite(glow); base.alpha_composite(crisp)
 o=base.resize((1024,1024),Image.LANCZOS).convert("RGB")
-o.save("/home/pavliukov/ipodwork/NanoRework/docs/nanogl-logo.png")
-o.resize((256,256),Image.LANCZOS).save("/home/pavliukov/ipodwork/NanoRework/docs/nanogl-logo-256.png")
+o.save(os.path.join(HERE,"nanogl-logo.png"))
+o.resize((256,256),Image.LANCZOS).save(os.path.join(HERE,"nanogl-logo-256.png"))

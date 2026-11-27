@@ -1,6 +1,6 @@
 /*
  * handoff.S -- SRAM hand-off stub and CPU takeover bridge for iPod nano 7G
- * (spec: docs/tasks/piece3-handoff.md, plan: docs/research/dualboot-chainloader-plan.md).
+ * (plan: docs/research/dualboot-chainloader-plan.md).
  *
  * Provides:
  *   handoff_to_payload(const void *payload, uint32_t size)

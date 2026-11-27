@@ -1,6 +1,6 @@
 # Piece 2: orderly hardware shutdown (`hw_shutdown_all`)
 
-Spec: `docs/tasks/piece2-shutdown.md`. The code is in `shutdown.c` and `shutdown.h`.
+The code is in `shutdown.c` and `shutdown.h`.
 Build check: `make -C probe/chainloader` (or the `shutdown-check` target alone). It compiles `shutdown.o` with the SDK app flags and `-Werror`. It then links the object on its own with `-nostdlib`, libgcc and `--no-undefined`. Any OS, SDK or libc reference fails the build. Result: 1020 bytes of code, 80 bytes of bss (the `hw_shutdown_last` log), no undefined symbols.
 
 ## Sources

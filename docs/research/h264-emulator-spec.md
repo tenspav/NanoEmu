@@ -191,7 +191,7 @@ HLE Architecture:
 6. TEST ASSET & PROOF OF SUCCESS PLAN
 ================================================================================
 Real Test Asset Located on Work Machine:
-  Path: `/home/pavliukov/ipodwork/music-db-proto/ipod-app/nanoapps/lvgl/tests/src/test_assets/test_video_birds.mp4`
+  Path: `../music-db-proto/ipod-app/nanoapps/lvgl/tests/src/test_assets/test_video_birds.mp4`
   Specifications (verified with ffprobe):
     - Video Stream: H.264 High Profile (avc1), yuv420p, 432x240, 25.05 fps, 535 kbps.
     - Audio Stream: AAC-LC (mp4a), 44100 Hz, stereo, 160 kbps.

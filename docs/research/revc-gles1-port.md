@@ -14,7 +14,7 @@ der.cpp` equivalent: fixed-function matrix, light, material, texture and vertex-
 - Allocate **12 textures + 6 geometry + 10 code/game pools/collision/scripts + 3 audio + 3 streaming/decode scratch + 1 display/depth + 5 reserve = 40 MiB**; count GPU allocations against shared RAM.
 - Texture cost with full mipmaps: `W×H×bytes×4/3`; 256² RGB565 ≈171 KiB, 128² ≈43 KiB; 12 MiB holds ~72 or ~288 respectively, before metadata/driver overhead.
 - At 36-byte vertices and roughly six 16-bit indices/vertex, 6 MiB holds ~131k resident vertices with one packed copy; RW source arrays plus CPU staging plus VBO can cut that substantially. Reuse/free staging and measure allocations.
-- [Streaming.cpp:225](/home/pavliukov/ipodwork/NanoRework/games/reVC/src/core/Streaming.cpp:225) imposes ≥65 MiB streaming alone; accounting uses IMG sector sizes, not actual expanded allocations. Replace the floor, instrument live bytes, bound scratch/archive entries, reduce draw distance/traffic and stream aggressively.
+- `Streaming.cpp:225` imposes ≥65 MiB streaming alone; accounting uses IMG sector sizes, not actual expanded allocations. Replace the floor, instrument live bytes, bound scratch/archive entries, reduce draw distance/traffic and stream aggressively.
 - Mobile asset shrinkage **cannot be established from this tree**: mobile scripts/filter modes exist, but no shipped-mobile asset comparison or reduction pipeline. Downsampling, 16-bit/PVRTC conversion, stronger LODs and smaller resident sets are proposed port work.
 
 5. **Milestones to first spinning 3D render**

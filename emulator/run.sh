@@ -81,10 +81,12 @@ set -euo pipefail
 
 HERE=$(cd "$(dirname "$0")" && pwd)
 QEMU="$HERE/build/qemu-system-arm"
-OS_DEFAULT=/home/pavliukov/ipodwork/bt-research-20261007/nano-os-20261007/retailos-08000000.bin
-IRAM_DEFAULT=/home/pavliukov/ipodwork/bt-research-20261007/nano-os-20261007/iram-22000000.bin
-RAMFULL_DEFAULT=/home/pavliukov/ipodwork/bt-research-20261007/nano-os-20261007/ram-full-08000000.bin
-CTX_DEFAULT=/home/pavliukov/ipodwork/bt-research-20261007/nano-os-20261007/ctx.bin
+# Where a flag given without a value looks for captures (override: NANO7_DUMPS).
+DUMPS=${NANO7_DUMPS:-$HERE/../dumps/live}
+OS_DEFAULT=$DUMPS/retailos-08000000.bin
+IRAM_DEFAULT=$DUMPS/iram-22000000.bin
+RAMFULL_DEFAULT=$DUMPS/ram-full-08000000.bin
+CTX_DEFAULT=$DUMPS/ctx.bin
 
 MARGS="nano7,state-dir=$HERE/state,screens-dir=$HERE/screens"
 # default bootrom: the real dump, if present

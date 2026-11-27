@@ -1,6 +1,6 @@
 /*
  * chainloader.c -- Warm-takeover kexec launcher application for iPod nano 7G
- * (spec: docs/tasks/piece3-handoff.md, plan: docs/research/dualboot-chainloader-plan.md).
+ * (plan: docs/research/dualboot-chainloader-plan.md).
  *
  * Sequence:
  *   1. Locate and stage payload.bin in DRAM:

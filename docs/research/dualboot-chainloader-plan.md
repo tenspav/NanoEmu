@@ -314,7 +314,7 @@ Phase B: Emulated Disk Patching (Zero Image Modification)
 --------------------------------------------------------------------------------
 Inject the Chainloader app into the emulated disk using `disk_patch.py`:
 ```bash
-cd /home/pavliukov/ipodwork/NanoRework/emulator
+cd emulator
 python3 tools/disk_patch.py ../dumps/ipod-disk.dd \
     /Apps/Executables/Nanosync.hbapp=../probe/chainloader/build/chainloader.hbapp \
     -o rsrc/chainloader-as-nanosync.patch
@@ -409,7 +409,7 @@ To completely remove the Chainloader app and restore the exact prior disk state:
    ```
 2. Restore original app pack from backup:
    ```bash
-   sudo cp /home/pavliukov/ipodwork/NanoRework/dumps/apps-backup-20261013T032913Z/AllApps-B.pack \
+   sudo cp dumps/apps-backup-20261013T032913Z/AllApps-B.pack \
            /mnt/ipod/Apps/AllApps-B.pack
    ```
 3. Remove Chainloader files:
@@ -421,7 +421,7 @@ To completely remove the Chainloader app and restore the exact prior disk state:
 4. Verify checksums against manifest:
    ```bash
    cd /mnt/ipod/Apps
-   sha256sum -c /home/pavliukov/ipodwork/NanoRework/dumps/apps-backup-20261013T032913Z/MANIFEST.sha256
+   sha256sum -c dumps/apps-backup-20261013T032913Z/MANIFEST.sha256
    ```
 5. Clean unmount and eject:
    ```bash

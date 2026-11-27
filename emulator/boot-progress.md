@@ -2022,7 +2022,7 @@ TEST: no gamepad on this host, no input-group access, /dev/uinput is root-only. 
   - auto mode without permission prints the "input" group hint once.
   - Screen: screens/session62/hidhost-host-gamepad.png.
 
-## Session 63 (2026-10-15): NanoGL - PVRTC 4bpp / 2bpp and paletted 4bpp / 8bpp textures (docs/tasks/pvrtc-spec.md)
+## Session 63 (2026-10-15): NanoGL - PVRTC 4bpp / 2bpp and paletted 4bpp / 8bpp textures
 DRIVER (disassembly of glCompressedTexImage2D 0x08483794): it accepts all 14 tokens.
   - Paletted textures: the driver expands them on the CPU to 8888 (RGB8 / RGBA8), 565, 4444 or 5551 and
     uploads them like glTexImage2D. The GPU never sees indices or a palette.

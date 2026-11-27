@@ -1,6 +1,6 @@
 # Piece 3: SRAM Hand-off Stub & CPU Takeover (`handoff.S`, `handoff.h`, `chainloader.c`)
 
-This document accompanies the SRAM hand-off implementation in `probe/chainloader/` (`handoff.S`, `handoff.h`, `chainloader.c`, `Makefile`), fulfilling the requirements of `docs/tasks/piece3-handoff.md` and the architecture in `docs/research/dualboot-chainloader-plan.md`.
+This document accompanies the SRAM hand-off implementation in `probe/chainloader/` (`handoff.S`, `handoff.h`, `chainloader.c`, `Makefile`), following the architecture in `docs/research/dualboot-chainloader-plan.md`.
 
 ---
 

@@ -1,7 +1,9 @@
 APP_NAME := probe
 SRCS     := probe.c
 RELOC    := 1
-include /home/pavliukov/ipodwork/NanoApps/sdk/hb_app.mk
+# NanoApps SDK location (override: make NANOAPPS=/path/to/NanoApps)
+NANOAPPS ?= ../../NanoApps
+include $(NANOAPPS)/sdk/hb_app.mk
 
 # deliver the blob at the repo root of this probe dir as probe.hbapp
 all: probe.hbapp

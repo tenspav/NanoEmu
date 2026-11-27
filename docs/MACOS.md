@@ -1,6 +1,6 @@
 # NanoEmu on macOS
 
-NanoEmu builds natively on Apple Silicon Macs and packages as a normal
+NanoEmu builds natively on macOS and packages as a normal
 double-clickable app, **NanoEmu.app**: its own Dock icon and menu bar, a
 window titled "NanoEmu" showing the iPod's 240x432 screen at a whole-number
 zoom, the mouse as the touchscreen and the keyboard as the iPod's buttons.

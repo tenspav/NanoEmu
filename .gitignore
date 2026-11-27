@@ -17,7 +17,9 @@ __pycache__/
 .DS_Store
 
 # too big / copyrighted firmware
-emulator/*.log
+*.log
+!probe/hidhost/screens/**/*.log
+emulator/*.pcs
 emulator/retailos-patched.bin
 workers/
 games/

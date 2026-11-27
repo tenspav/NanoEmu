@@ -1,6 +1,6 @@
 /*
  * shutdown.c -- hw_shutdown_all(): stop the RetailOS hardware activity before
- * the chainloader takes the CPU (docs/tasks/piece2-shutdown.md). Order and
+ * the chainloader takes the CPU. Order and
  * register choice: docs/research/dualboot-chainloader-plan.md phase 3,
  * checked against the NanoEmu device models (emulator/machine/hw/arm/);
  * where they disagree the model wins (it boots the real OS), and PIECE2.md

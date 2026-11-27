@@ -1,6 +1,6 @@
 /*
  * handoff.h -- SRAM hand-off stub and CPU takeover interface
- * (spec: docs/tasks/piece3-handoff.md, plan: docs/research/dualboot-chainloader-plan.md).
+ * (plan: docs/research/dualboot-chainloader-plan.md).
  *
  * Provides handoff_to_payload():
  *   1. Copies a position-independent trampoline into internal SRAM (0x22000000)

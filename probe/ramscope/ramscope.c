@@ -1,6 +1,6 @@
 /*
  * RAMScope, does this iPod nano 7G physically have more than the visible 64 MB
- * of DRAM?   Raw-surface homebrew app (HBAppKind 1).
+ * of DRAM?  Raw-surface homebrew app (HBAppKind 1).
  *
  * v3 (device evidence: reads of mapped PA 0x0c000000 return 0 without a fault,
  * the first WRITE hung the bus -> watchdog reset). Steps, one per UI frame,

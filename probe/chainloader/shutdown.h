@@ -1,6 +1,6 @@
 /*
  * shutdown.h -- orderly hardware shutdown before the chainloader hands the
- * CPU to a bare-metal payload (spec: docs/tasks/piece2-shutdown.md, plan:
+ * CPU to a bare-metal payload (plan:
  * docs/research/dualboot-chainloader-plan.md phase 3; every register written
  * is listed in PIECE2.md).
  *

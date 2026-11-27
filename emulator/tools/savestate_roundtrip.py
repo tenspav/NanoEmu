@@ -5,7 +5,7 @@ import json, subprocess, sys, time, hashlib
 from pathlib import Path
 from PIL import Image, ImageChops
 
-ROOT = Path('/home/pavliukov/ipodwork/NanoRework')
+ROOT = Path(__file__).resolve().parents[2]
 out = Path(sys.argv[1]).resolve(); out.mkdir(parents=True, exist_ok=True)
 state = out / 'state'
 import os

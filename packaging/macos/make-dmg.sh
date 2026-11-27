@@ -1,6 +1,5 @@
 #!/bin/bash
-# make-dmg.sh -- NanoEmu-<version>.dmg with the drag-to-Applications layout
-# (docs/tasks/packaging-spec.md).
+# make-dmg.sh -- NanoEmu-<version>.dmg with the drag-to-Applications layout.
 #
 #   emulator/build.sh && emulator/macos/make-app.sh && packaging/macos/make-dmg.sh
 #

@@ -1,6 +1,6 @@
 # Piece 1: Bare-Metal Hello Payload Implementation Notes
 
-This document accompanies the bare-metal payload in `probe/chainloader/` (`payload_hello.c`, `start.S`, `payload.ld`, `Makefile`), implementing the requirements of `docs/tasks/piece1-payload.md`.
+This document accompanies the bare-metal payload in `probe/chainloader/` (`payload_hello.c`, `start.S`, `payload.ld`, `Makefile`), implementing piece 1 of the chainloader.
 
 ---
 
